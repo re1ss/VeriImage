@@ -1,0 +1,6 @@
+{
+  "name": "VeriImage - Analisador Forense de Imagens",
+  "description": "Ferramenta de análise de manipulação de imagens usando ELA, histogramas e detecção de bordas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
